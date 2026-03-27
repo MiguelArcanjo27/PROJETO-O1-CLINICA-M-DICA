@@ -1,0 +1,15 @@
+{
+    "name": "miguel/clinica",
+    "autoload": {
+        "psr-4": {
+            "miguel\\Clinica\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Miguel",
+            "email": "mg4422718@gmail.com"
+        }
+    ],
+    "require": {}
+}
